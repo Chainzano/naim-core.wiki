@@ -1,0 +1,6 @@
+A plane specifies which services NAIM runs for a workload. Use `desired-state.v2.json` as the plane specification.
+
+1. If an external client sends inference requests, start with the [inference backend](https://github.com/Chainzano/naim-node/blob/main/config/v2-llm-backend-only/desired-state.v2.json). If the plane also runs an application, start with [inference with an application](https://github.com/Chainzano/naim-node/blob/main/config/v2-llm-with-app/desired-state.v2.json).
+2. For multiple `llama.cpp` replicas, compare [two nodes](https://github.com/Chainzano/naim-node/blob/main/config/v2-llama-backend/desired-state.v2.json) with [one node](https://github.com/Chainzano/naim-node/blob/main/config/v2-llama-replicas/desired-state.v2.json). The workers of each replica are on one node. For a GPU workload without inference, use the [GPU worker example](https://github.com/Chainzano/naim-node/blob/main/config/v2-gpu-worker/desired-state.v2.json).
+3. Review the [example notes](https://github.com/Chainzano/naim-node/blob/main/config/v2-examples.README.md). Copy the selected file and set the model, images, and placement for your deployment as applicable.
+4. Sign in to the [Web UI](https://github.com/Chainzano/naim-web-ui/wiki/Run-with-a-controller). Check the connected node inventory and available GPUs before you start the plane.
