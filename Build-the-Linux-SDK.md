@@ -1,7 +1,7 @@
 Use this procedure to make the SDK for NAIM CLI on Linux x86-64.
 
 1. If you build the SDK for NAIM CLI, check out the NAIM Core commit in the [CLI library lock](https://github.com/Chainzano/naim-cli/blob/main/library.lock.json).
-2. Install GCC 13, CMake, Ninja, and the dependencies in the [build instructions](https://github.com/Chainzano/naim-node#build-the-linux-sdk). Prepare vcpkg and set `VCPKG_ROOT` to its checkout directory.
+2. Install GCC 13, CMake, Ninja, and the dependencies in the [build instructions](https://github.com/Chainzano/naim-core#build-the-linux-sdk). Prepare vcpkg and set `VCPKG_ROOT` to its checkout directory.
 3. From the NAIM Core repository, configure and build the package.
 
 ```bash

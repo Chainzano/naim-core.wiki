@@ -1,1 +1,1 @@
-[Chainzano](https://chainzano.com) · [NAIM Core](https://github.com/Chainzano/naim-node) · [NAIM CLI](https://github.com/Chainzano/naim-cli) · [NAIM Web UI](https://github.com/Chainzano/naim-web-ui) · [All guides](https://github.com/Chainzano/.github/wiki)
+[Chainzano](https://chainzano.com) · [NAIM Core](https://github.com/Chainzano/naim-core) · [NAIM CLI](https://github.com/Chainzano/naim-cli) · [NAIM Web UI](https://github.com/Chainzano/naim-web-ui) · [All guides](https://github.com/Chainzano/.github/wiki)
